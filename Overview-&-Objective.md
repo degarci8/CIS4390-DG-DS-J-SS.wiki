@@ -57,7 +57,7 @@ The platform uses a dual-hub architecture to separate marketing, client experien
 
 ---
 
-## Project Milestones: E.g. Major steps required to complete your project.
+## Project Milestones: E.g. Major steps required to complete the project.
 
 * Milestone 1: Discovery & Requirements
 * Milestone 2: N8N Infrastructure & Data Model
